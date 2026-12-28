@@ -1,0 +1,19 @@
+{
+  "name": "zapi",
+  "displayName": "Zapi",
+  "version": "1.0.0",
+  "description": "Connects Claude Code to your company's WhatsApp Business numbers on Zapi: search and send messages, manage templates, read groups, and configure webhooks.",
+  "author": {
+    "name": "Todas Essas Coisas",
+    "url": "https://zapi.tec.br"
+  },
+  "homepage": "https://zapi.tec.br",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-business",
+    "messaging",
+    "meta"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

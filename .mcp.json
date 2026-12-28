@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zapi": {
+      "type": "http",
+      "url": "https://zapi.tec.br/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "zapi",
+  "description": "Zapi plugins for Claude Code.",
+  "owner": {
+    "name": "Todas Essas Coisas",
+    "url": "https://zapi.tec.br"
+  },
+  "plugins": [
+    {
+      "name": "zapi",
+      "source": "./",
+      "description": "WhatsApp Business on Zapi, inside Claude Code."
+    }
+  ]
+}
