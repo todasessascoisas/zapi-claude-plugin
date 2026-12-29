@@ -35,7 +35,7 @@ Claude Code talks directly to Zapi over HTTPS with an OAuth token you can revoke
 
 ## Support
 
-Open a ticket from the Support page inside Zapi, or write to privacidade@zapi.tec.br about data and privacy.
+Email suporte@zapi.tec.br (see https://zapi.tec.br/suporte). Requests about personal data go to privacidade@zapi.tec.br.
 
 ## License
 
