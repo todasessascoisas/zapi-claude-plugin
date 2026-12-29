@@ -13,7 +13,7 @@ packages and stores nothing on your machine. Its tools let Claude:
 - send text messages, interactive messages with buttons, and approved templates;
 - list and create message templates (Meta reviews new templates);
 - list imported WhatsApp groups and search their messages;
-- list, inspect, configure and disable webhook URLs, and rotate their signing secret.
+- list, inspect, configure and disable webhook URLs (signing secrets stay in the Zapi dashboard).
 
 Tools that send messages or change webhooks are marked as such, so Claude Code asks before using them.
 
